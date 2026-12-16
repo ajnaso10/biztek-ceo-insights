@@ -1,0 +1,10 @@
+{
+  "user": "ubuntu",
+  "baseInstall": "cd /tmp\nbash /agent/repos/biztek-ceo-insights/.cursor/base-install.sh",
+  "install": "[ ! -d '/agent/repos/biztek-ceo-insights' ] || cd '/agent/repos/biztek-ceo-insights' || exit $?\nbash .cursor/install.sh",
+  "start": "[ ! -d '/agent/repos/biztek-ceo-insights' ] || cd '/agent/repos/biztek-ceo-insights' || exit $?\nbash .cursor/start.sh",
+  "ports": [
+    { "name": "frappe", "port": 8000 },
+    { "name": "socketio", "port": 9000 }
+  ]
+}
